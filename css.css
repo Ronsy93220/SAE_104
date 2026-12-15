@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    line-height: 26px;
+    margin: 0px;
+    padding: 20px;
+}
+
+/* Menu de navigation */
+nav {
+    text-align: center;
+    padding: 15px 0px;
+    margin-bottom: 35px;
+    background-color: grey;
+}
+
+nav a{
+    color: black;   
+    font-weight: bold;
+    font-size: 26px;
+    margin: 0px 22px;
+}
+
+nav a:hover {
+    color: whitesmoke;
+    text-decoration: underline;
+}
+
+/* Titres */
+h1, h2, h3 {
+    color: black;
+}
+
+h1 {
+    text-decoration: underline;
+}
+
+/* Images, audio et vidéos */
+audio, img, iframe {
+    max-width: 100%;
+    display: block;
+    margin: 15px 0px;
+}
+
+/* Bouton retour en haut */
+.retour_haut {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 14px;
+    border: 1px solid; black;
+    color: black;
+    font-size: 16px;
+}
+
+.sommaire{
+    color: mediumpurple;
+}
